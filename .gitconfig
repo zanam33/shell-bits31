@@ -1,0 +1,6 @@
+[user]
+	name = Zana Mahmoud
+	email = zanam33@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
